@@ -1,0 +1,104 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+  background: #111a20;
+  color: #f5f7f8;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body { min-height: 100vh; }
+.page {
+  width: 100%;
+  max-width: 486px;
+  min-height: 100vh;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #111a20;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  display: block;
+  width: 100%;
+  height: auto;
+  flex: 0 0 auto;
+}
+.join-button {
+  width: calc(100% - 40px);
+  min-height: 63px;
+  margin: 16px 20px 0;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border: 1px solid #45b9e6;
+  border-radius: 15px;
+  color: #f7fbfd;
+  text-decoration: none;
+  font-size: clamp(16px, 4.2vw, 18px);
+  font-weight: 700;
+  background: linear-gradient(110deg, #174a67, #12364d 58%, #172d3b);
+  box-shadow: 0 0 0 2px rgba(60,177,220,.08), 0 8px 22px rgba(0,0,0,.2);
+}
+.telegram-icon {
+  width: 39px; height: 39px; flex: 0 0 39px;
+  display: grid; place-items: center;
+  border-radius: 50%; background: #29a9df;
+  color: white; font-size: 22px; transform: rotate(-12deg);
+}
+.arrow { margin-left: auto; font-size: 29px; line-height: 1; font-weight: 300; }
+.beliefs {
+  margin: 17px 20px 0;
+  padding: 17px 17px 18px;
+  border: 1px solid rgba(91,157,183,.25);
+  border-radius: 13px;
+  background: rgba(6,19,27,.72);
+}
+.beliefs h1 {
+  margin: 0 0 12px;
+  color: #e5c477;
+  text-align: center;
+  font-size: clamp(16px, 4.3vw, 18px);
+  line-height: 1.4;
+  font-weight: 700;
+}
+.beliefs p {
+  margin: 10px 0;
+  color: #f2f4f5;
+  font-size: clamp(15px, 4vw, 16px);
+  line-height: 1.45;
+  font-weight: 600;
+}
+.footer {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: auto;
+  flex: 0 0 auto;
+}
+@media (min-width: 600px) {
+  body { padding: 0; }
+  .page { box-shadow: 0 0 40px rgba(0,0,0,.35); }
+}
+
+
+.market-coverage {
+  margin: 18px 14px 0;
+  padding: 0;
+}
+.coverage-copy {
+  margin: 0 5px 14px;
+  color: #f2f5f6;
+  font-size: clamp(15px, 4.1vw, 17px);
+  line-height: 1.65;
+  font-weight: 650;
+  text-align: center;
+}
+.markets-screenshot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 13px;
+  object-fit: contain;
+}
